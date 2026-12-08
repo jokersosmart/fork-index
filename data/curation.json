@@ -1,0 +1,991 @@
+{
+  "_meta": {
+    "note": "人工維護檔：repo -> [分類代號, 處置建議, 一句話用途]。sync.py 會讀此檔產生所有索引；新 fork 若未登錄會出現在 README 的「待分類」清單。",
+    "actions": [
+      "核心",
+      "參考",
+      "可轉星",
+      "釋放"
+    ]
+  },
+  "manim": [
+    "F",
+    "參考",
+    "3Blue1Brown 數學解說動畫引擎，Manim 類技能底層"
+  ],
+  "VIctory": [
+    "-",
+    "釋放",
+    "已被 DMCA 下架（2026-12-01, Take-Two），無法使用"
+  ],
+  "xcl": [
+    "-",
+    "釋放",
+    "已被 DMCA 下架（2026-12-03, Take-Two），無法使用"
+  ],
+  "awesome-typesafe-jev": [
+    "K",
+    "可轉星",
+    "TypeSafe System One 資源彙整，非日常依賴"
+  ],
+  "agent-skills-1": [
+    "A",
+    "參考",
+    "Addy Osmani 的工程師級 skills，重流程與品質"
+  ],
+  "ecc": [
+    "B",
+    "參考",
+    "Agent harness 效能優化：skills／本能／記憶／安全"
+  ],
+  "drawio-skill": [
+    "E",
+    "參考",
+    "自然語言生成 draw.io 架構圖"
+  ],
+  "aixbdd-skill-homework-template": [
+    "A",
+    "可轉星",
+    "水球學院 AI×BDD 課程作業骨架，沒上課就用不到"
+  ],
+  "seo-coach": [
+    "H",
+    "參考",
+    "開源 SEO 教練，可拿自己的站練判斷"
+  ],
+  "open-code-review": [
+    "J",
+    "參考",
+    "阿里開源的混合式程式碼審查工具"
+  ],
+  "claude-code-sketch": [
+    "B",
+    "可轉星",
+    "在終端把回答畫成圖表／流程圖"
+  ],
+  "skills-1": [
+    "A",
+    "核心",
+    "Anthropic 官方 Agent Skills 範例，寫自訂 skill 的教科書"
+  ],
+  "apify-agent-skills": [
+    "G",
+    "參考",
+    "Apify 爬蟲平台的官方 skills，要大量抓資料時用"
+  ],
+  "anyCreature": [
+    "L",
+    "可轉星",
+    "專案內即時生成角色／生物素材"
+  ],
+  "skills": [
+    "A",
+    "參考",
+    "301 個跨 22 領域的 coding agent skills 合集"
+  ],
+  "antigravity2-tw": [
+    "I",
+    "可轉星",
+    "Google Antigravity 繁中在地化包，沒在用就閒置"
+  ],
+  "creator-cockpit": [
+    "H",
+    "參考",
+    "自媒體內容經營駕駛艙：檔期／管線／復盤"
+  ],
+  "i-have-adhd": [
+    "A",
+    "參考",
+    "逼 agent 先給答案再解釋，縮短輸出"
+  ],
+  "ARTEX": [
+    "J",
+    "參考",
+    "自主滲透測試系統，做資安驗證時參考"
+  ],
+  "pstack": [
+    "A",
+    "參考",
+    "嚴謹 AI 協作的 skills 與原則集"
+  ],
+  "thinkwithblack-skill": [
+    "H",
+    "參考",
+    "365 個中英行銷 skills（文案／廣告／品牌）"
+  ],
+  "pi-skills": [
+    "A",
+    "參考",
+    "pi coding agent 的 skills，相容 Claude Code／Codex"
+  ],
+  "unlimited-ocr": [
+    "D",
+    "參考",
+    "百度長文件 OCR，長文解析品質高"
+  ],
+  "Unlimited-SVG": [
+    "E",
+    "參考",
+    "圖片轉 SVG 向量化，做圖示與插畫素材"
+  ],
+  "LiveCaption": [
+    "F",
+    "可轉星",
+    "本機離線即時雙語字幕翻譯"
+  ],
+  "humanizer": [
+    "H",
+    "參考",
+    "移除英文 AI 寫作痕跡的基準線 skill"
+  ],
+  "buzz": [
+    "B",
+    "可轉星",
+    "Block 的多代理通訊平台，偏實驗性"
+  ],
+  "BMAD-METHOD": [
+    "A",
+    "參考",
+    "敏捷 AI 開發方法論（PM／架構／開發角色分工）"
+  ],
+  "llm-atomic-wiki": [
+    "C",
+    "參考",
+    "Karpathy LLM Wiki 的原子筆記擴充"
+  ],
+  "career-ops": [
+    "L",
+    "可轉星",
+    "求職掃職缺＋依 CV 評分的 agent"
+  ],
+  "diagram-design": [
+    "E",
+    "參考",
+    "54 種編輯風格的圖表設計 skill"
+  ],
+  "glassquota": [
+    "B",
+    "可轉星",
+    "macOS 選單列看 Codex／Gemini／Claude 額度"
+  ],
+  "chrome-devtools-mcp": [
+    "G",
+    "參考",
+    "讓 agent 直接操作 Chrome DevTools 除錯"
+  ],
+  "clipy": [
+    "F",
+    "參考",
+    "AI 原生螢幕錄影：邊錄邊講，agent 幫你剪"
+  ],
+  "security-audit-skill": [
+    "J",
+    "參考",
+    "Cloudflare 多階段安全稽核 skill，可重複套用"
+  ],
+  "build-your-own-x": [
+    "K",
+    "參考",
+    "從零重造經典技術的教學索引"
+  ],
+  "codegraph": [
+    "C",
+    "參考",
+    "預先索引的程式碼知識圖，隨改動同步"
+  ],
+  "marketingskills": [
+    "H",
+    "參考",
+    "CRO／文案／SEO／成長的 marketing skills"
+  ],
+  "Light-Help": [
+    "L",
+    "可轉星",
+    "協助觀眾完成複雜操作的小工具集"
+  ],
+  "dsh-our-free-model-backup": [
+    "B",
+    "釋放",
+    "只是上游的 append-only 鏡像，無保留價值"
+  ],
+  "sprite-stacking": [
+    "E",
+    "可轉星",
+    "四視角像素圖轉可旋轉偽 3D，遊戲素材用"
+  ],
+  "brain-kit": [
+    "C",
+    "可轉星",
+    "把個人語料變成可載入 agent 的人設"
+  ],
+  "asd-ste100-skill": [
+    "A",
+    "參考",
+    "ASD-STE100 簡明技術英文規則，寫規格書有用"
+  ],
+  "claude-work-mode": [
+    "B",
+    "可轉星",
+    "Claude Code 的 /work-mode 自動／輸出／收尾模式"
+  ],
+  "history-find": [
+    "B",
+    "參考",
+    "用模糊印象找回過去的 AI 對話"
+  ],
+  "pii-guard": [
+    "J",
+    "參考",
+    "繁中個資去識別化，送進 AI 前先脫敏"
+  ],
+  "100x-engineer-skill": [
+    "A",
+    "參考",
+    "把提示詞變成形式化驗證的產碼流程"
+  ],
+  "OmniVoice-Studio": [
+    "F",
+    "參考",
+    "全本機 ElevenLabs 替代：聲音複製／設計／配音"
+  ],
+  "codebase-memory-mcp": [
+    "C",
+    "參考",
+    "程式碼＋文件＋基礎設施的持久記憶 MCP"
+  ],
+  "ponytail": [
+    "A",
+    "參考",
+    "讓 agent 用「最懶資深工程師」思維，少寫冗碼"
+  ],
+  "agentic-design-patterns": [
+    "K",
+    "參考",
+    "代理設計模式繁中讀本"
+  ],
+  "agentready": [
+    "G",
+    "可轉星",
+    "把網站語意 HTML 轉成 agent 可用的 WebMCP 工具"
+  ],
+  "andrej-karpathy-skills": [
+    "A",
+    "參考",
+    "單一 AGENTS.md 改善 Copilot CLI 行為"
+  ],
+  "ask-bridge": [
+    "G",
+    "可轉星",
+    "在終端透過真 Chrome 問 ChatGPT／Gemini"
+  ],
+  "best-wsl-ubuntu-setup": [
+    "I",
+    "參考",
+    "最佳 WSL＋Ubuntu 設定，換機時照抄"
+  ],
+  "carnac": [
+    "L",
+    "可轉星",
+    "鍵盤按鍵視覺化，教學錄影用"
+  ],
+  "codex-cli-token-efficiency-benchmark": [
+    "B",
+    "參考",
+    "量測 Codex CLI 各情境的 token／費用／耗時"
+  ],
+  "codex-pet-willh": [
+    "L",
+    "可轉星",
+    "保哥的 Codex 桌寵，趣味性"
+  ],
+  "codex-reset-checker": [
+    "B",
+    "參考",
+    "查 Codex／ChatGPT 額度重置與到期時程"
+  ],
+  "discord-markdown-converter": [
+    "I",
+    "可轉星",
+    "Markdown 一鍵轉 Discord 相容格式"
+  ],
+  "git-setup": [
+    "I",
+    "可轉星",
+    "npx 一鍵設好 git 身分與金鑰"
+  ],
+  "mcp-cli": [
+    "B",
+    "參考",
+    "與 MCP 伺服器互動的輕量 CLI"
+  ],
+  "now": [
+    "I",
+    "可轉星",
+    "一條命令部署靜態網站"
+  ],
+  "TokenUsageInsights": [
+    "B",
+    "參考",
+    "Token 戰情室（唯一有自有改動的 fork，ahead 1）"
+  ],
+  "QwenASRMiniTool": [
+    "F",
+    "參考",
+    "OpenVINO 加速的即時語音辨識與字幕"
+  ],
+  "ECPay-API-Skill": [
+    "I",
+    "參考",
+    "綠界金流 API 的 AI skill，接金流時用"
+  ],
+  "marketing-for-founders": [
+    "H",
+    "可轉星",
+    "早期用戶獲取（10／100／1000）行銷手冊"
+  ],
+  "Understand-Anything": [
+    "C",
+    "參考",
+    "把程式碼變成可探索的互動知識圖"
+  ],
+  "fast-anything": [
+    "I",
+    "參考",
+    "只把最慢的 5% 熱點改寫成 Rust 的流程"
+  ],
+  "Claude-BugHunter": [
+    "J",
+    "參考",
+    "85 個技能的外部紅隊／漏洞挖掘包"
+  ],
+  "ithome-ironman-autopost": [
+    "H",
+    "可轉星",
+    "iThome 鐵人賽自動發文"
+  ],
+  "firecrawl": [
+    "G",
+    "核心",
+    "把網頁轉成 agent 可用資料的抓取基礎設施"
+  ],
+  "open-lovable": [
+    "E",
+    "參考",
+    "看到喜歡的網站就複刻成 React 應用"
+  ],
+  "taiwan-md": [
+    "K",
+    "參考",
+    "AI 友善的台灣知識庫"
+  ],
+  "gstack": [
+    "A",
+    "參考",
+    "讓 agent 寫的碼可信任：審查／QA／防呆／帶證據的 PR"
+  ],
+  "cc-mod-image-view": [
+    "B",
+    "可轉星",
+    "貼圖顯示縮圖，取代 [Image #n] 佔位"
+  ],
+  "gggodlin-cc-harness": [
+    "B",
+    "參考",
+    "Claude Code 治理層：gates／hooks／review／spec→ticket"
+  ],
+  "git-credential-manager": [
+    "I",
+    "可轉星",
+    "跨平台 git 憑證安全儲存"
+  ],
+  "awesome-copilot": [
+    "A",
+    "參考",
+    "GitHub 官方 Copilot 指令／agent／skill 社群集"
+  ],
+  "harness2": [
+    "B",
+    "參考",
+    "Google Research 的 agent harness（無說明，待讀 README）"
+  ],
+  "elephant-goldfish-model": [
+    "A",
+    "參考",
+    "Google 的 agent 軟體設計與審查外掛"
+  ],
+  "modern-web-guidance-src": [
+    "I",
+    "參考",
+    "讓 coding agent 跟上現代 Web 最佳實務"
+  ],
+  "graphify": [
+    "C",
+    "參考",
+    "把 code／文件／SQL／PDF 變成可查詢知識圖"
+  ],
+  "GSAP": [
+    "F",
+    "參考",
+    "高效能 JS 動畫庫，HTML 影片底層"
+  ],
+  "claude-skill-social-post": [
+    "H",
+    "參考",
+    "學你的 FB 語氣並自動發到 FB／IG／Threads／X"
+  ],
+  "video-autopilot-kit": [
+    "F",
+    "釋放",
+    "上游已退役，改推 Editkin"
+  ],
+  "awesome-agent-architecture": [
+    "K",
+    "參考",
+    "從零學 AI agent 架構"
+  ],
+  "google-qr-sms-helper": [
+    "L",
+    "可轉星",
+    "把 Google 強制 QR 驗證改回簡訊驗證碼"
+  ],
+  "headroom": [
+    "C",
+    "核心",
+    "送進 LLM 前壓縮工具輸出／日誌／RAG，省約 20% token"
+  ],
+  "hyperframes": [
+    "F",
+    "核心",
+    "HTML→影片框架，Manus 的 HTML 影片技能就靠它"
+  ],
+  "hindsight": [
+    "C",
+    "參考",
+    "會從經驗學習的 agent 記憶"
+  ],
+  "claude-real-video": [
+    "F",
+    "參考",
+    "讓 LLM 真的「看」影片：場景抽幀＋逐字稿"
+  ],
+  "ppt-master": [
+    "E",
+    "核心",
+    "文件或主題轉成原生 PowerPoint（形狀／轉場／動畫）"
+  ],
+  "raven-ai-workflow-toolbox": [
+    "A",
+    "可轉星",
+    "一人公司 AI 工作流（預覽版）"
+  ],
+  "resume-skills": [
+    "H",
+    "釋放",
+    "上游已遷到 aa22396584/resume-skills"
+  ],
+  "opencli": [
+    "G",
+    "參考",
+    "把任何網站變成 CLI，並用你已登入的瀏覽器"
+  ],
+  "voicebox": [
+    "F",
+    "參考",
+    "開源 AI 語音工作室：複製／聽寫／生成"
+  ],
+  "bgutil-ytdlp-pot-provider-rs": [
+    "G",
+    "可轉星",
+    "yt-dlp 的 PO token 提供者（Rust 版）"
+  ],
+  "baoyu-skills": [
+    "A",
+    "核心",
+    "保哥系繁中 skills 集，語境最貼近你"
+  ],
+  "caveman": [
+    "C",
+    "參考",
+    "讓 agent 話少 token 少：skill＋本機代理"
+  ],
+  "spectra-app": [
+    "A",
+    "參考",
+    "規格驅動開發（桌面 app＋CLI＋skills），對應你的 spec-kit 流程"
+  ],
+  "prompt_optimizer": [
+    "A",
+    "釋放",
+    "上游一年多未更新，功能已被現有工具覆蓋"
+  ],
+  "zh-tw-writing": [
+    "H",
+    "參考",
+    "讓 AI 中文寫得像人：去 AI 腔與翻譯腔"
+  ],
+  "codync": [
+    "B",
+    "參考",
+    "開源 Grok Bot 替代，用自己訂閱操控 agent"
+  ],
+  "taste-skill": [
+    "E",
+    "參考",
+    "給 agent 設計品味：美術指導＋參考圖＋瀏覽器驗證"
+  ],
+  "opencodex": [
+    "B",
+    "參考",
+    "通用 provider 代理，任何模型接進 Codex／Claude Code"
+  ],
+  "ohmwork": [
+    "K",
+    "可轉星",
+    "可動手的電路模擬教學"
+  ],
+  "motion-design-skill": [
+    "F",
+    "參考",
+    "動態設計原則：timing／easing／編排"
+  ],
+  "open-diagram": [
+    "E",
+    "參考",
+    "會自我檢查排版的高密度架構圖 Python 元件"
+  ],
+  "landline-agent": [
+    "L",
+    "可轉星",
+    "讓 AI 幫你打市話（你批准後才撥號）"
+  ],
+  "google-timeline-visualizer": [
+    "L",
+    "可轉星",
+    "用 Google 足跡資料視覺化年度旅行"
+  ],
+  "grill_me_skills": [
+    "A",
+    "核心",
+    "Matt Pocock 的實戰 skills，直接可搬的 .agents 目錄"
+  ],
+  "mengto-skills": [
+    "A",
+    "參考",
+    "設計師／建構者的 agent skills（Meng To）"
+  ],
+  "pdoom-video": [
+    "F",
+    "可轉星",
+    "純程式碼渲染的音樂 MV 範例"
+  ],
+  "Live-Caption-Studio": [
+    "F",
+    "可轉星",
+    "台上講中文、台下即時多語字幕"
+  ],
+  "Markitdown": [
+    "D",
+    "核心",
+    "微軟文件轉 Markdown，處理資料的第一步"
+  ],
+  "skill-recorder": [
+    "A",
+    "參考",
+    "錄下你的操作，自動重建成 skill"
+  ],
+  "miniexcel-rust": [
+    "I",
+    "可轉星",
+    "跨平台輕量 Excel 匯入匯出"
+  ],
+  "llm-course": [
+    "K",
+    "參考",
+    "LLM 入門課程與路線圖"
+  ],
+  "rea": [
+    "J",
+    "參考",
+    "逆向工程工具（app 行為到原生二進位）"
+  ],
+  "agency-agents": [
+    "A",
+    "參考",
+    "一整套有分工與交付物的 AI 代理團隊"
+  ],
+  "last30days-skill": [
+    "G",
+    "參考",
+    "跨 Reddit／X／YT／TikTok 的社群研究 skill"
+  ],
+  "nod": [
+    "B",
+    "參考",
+    "n8n 的開源個人代理（有自己的電腦）"
+  ],
+  "prismantis": [
+    "B",
+    "可轉星",
+    "Claude Code 回覆美化：表格／圖表／主題"
+  ],
+  "pilotfish": [
+    "B",
+    "參考",
+    "多模型編排：前沿模型規劃、便宜模型執行"
+  ],
+  "sepia": [
+    "H",
+    "參考",
+    "去 AI 味 skill，相容多種 agent"
+  ],
+  "ui-ux-pro-max-skill": [
+    "E",
+    "參考",
+    "跨平台 UI/UX 設計智能 skill"
+  ],
+  "superpowers": [
+    "A",
+    "核心",
+    "最完整的 agent skills 框架與軟體開發方法論"
+  ],
+  "obsidian-skills": [
+    "D",
+    "參考",
+    "讓 agent 操作 Obsidian／Markdown／Bases"
+  ],
+  "open-slide": [
+    "E",
+    "參考",
+    "為 agent 而生的簡報框架"
+  ],
+  "gogcli": [
+    "I",
+    "參考",
+    "Google Workspace 終端 CLI"
+  ],
+  "openinterpreter": [
+    "B",
+    "參考",
+    "給開源模型的 coding agent"
+  ],
+  "OpenMontage": [
+    "F",
+    "參考",
+    "開源代理式影片製作系統（12 條管線）"
+  ],
+  "nospeaker": [
+    "L",
+    "可轉星",
+    "讓 MacBook 觸控板震動發聲"
+  ],
+  "herdr-web-ui": [
+    "B",
+    "參考",
+    "在桌面／手機／瀏覽器跟自架 agent 對話"
+  ],
+  "Agent-Reach": [
+    "G",
+    "核心",
+    "一個 CLI 讀寫 X／Reddit／YT／GitHub／小紅書，免 API 費"
+  ],
+  "impeccable": [
+    "E",
+    "參考",
+    "給 agent 的設計語彙：polish／bolder／critique／audit"
+  ],
+  "learnGitBranching": [
+    "K",
+    "參考",
+    "互動式 git 分支教學"
+  ],
+  "herdr-reviewr": [
+    "J",
+    "參考",
+    "在終端審 agent 的 diff 並把意見送回去"
+  ],
+  "video-explainer": [
+    "F",
+    "參考",
+    "任何主題／文件／網址轉 1 分鐘解說影片"
+  ],
+  "t3code": [
+    "B",
+    "參考",
+    "從任何電腦或手機操控 Claude Code／Codex"
+  ],
+  "claude-animated-text": [
+    "F",
+    "參考",
+    "64 種中文文字動態展示＋MP4 輸出腳本"
+  ],
+  "public-apis": [
+    "K",
+    "可轉星",
+    "免費 API 大全，查資料用"
+  ],
+  "KuroCat": [
+    "L",
+    "可轉星",
+    "桌面打字貓（Bongo Cat 替代）"
+  ],
+  "STB": [
+    "L",
+    "可轉星",
+    "腳本／前製會議用的 Mac 分鏡與通告 app"
+  ],
+  "claude-code-resources": [
+    "K",
+    "參考",
+    "Claude Code 中文學習資源懶人包"
+  ],
+  "speak-human-tw": [
+    "H",
+    "核心",
+    "繁中去 AI 味改寫，抓 38 種 AI 寫作痕跡"
+  ],
+  "pg-jev": [
+    "I",
+    "可轉星",
+    "用自然語言問 Postgres 資料表"
+  ],
+  "remotion-skills": [
+    "F",
+    "參考",
+    "Remotion 官方影片 skills（用 React 寫影片）"
+  ],
+  "CLIProxyAPI": [
+    "B",
+    "參考",
+    "把各家 CLI 包成統一 API，多模型代理的樞紐"
+  ],
+  "kidsnap": [
+    "L",
+    "可轉星",
+    "把小孩各期照片對齊成成長影片（僅 macOS）"
+  ],
+  "api-dashboard-generator": [
+    "I",
+    "可轉星",
+    "由 API 自動產生儀表板"
+  ],
+  "liteparse": [
+    "D",
+    "參考",
+    "LlamaIndex 的快速文件解析器"
+  ],
+  "amp": [
+    "C",
+    "可轉星",
+    "用 GitHub repo 當 agent 共享記憶"
+  ],
+  "herdr-gpui": [
+    "B",
+    "可轉星",
+    "Herdr 的原生 Rust／GPUI 客戶端"
+  ],
+  "blueprint": [
+    "E",
+    "參考",
+    "一句話描述技術棧就出可審查的架構圖"
+  ],
+  "design-doc-mermaid": [
+    "E",
+    "參考",
+    "設計文件轉 Mermaid 圖的 skill"
+  ],
+  "orca": [
+    "B",
+    "參考",
+    "用自己的訂閱跑一整隊 bot"
+  ],
+  "CodexBar": [
+    "B",
+    "可轉星",
+    "macOS 選單列看 Codex／Claude 用量"
+  ],
+  "craft-anything": [
+    "K",
+    "可轉星",
+    "拆解任何軟體怎麼運作，再自己做一個"
+  ],
+  "agent-skills": [
+    "A",
+    "參考",
+    "Supabase 官方 skills，接 Supabase 時用"
+  ],
+  "fast-jev-compaction": [
+    "C",
+    "可轉星",
+    "用 Jev 決策取代壓縮摘要的 plugin"
+  ],
+  "weknora": [
+    "D",
+    "參考",
+    "騰訊開源 RAG 知識平台（可自架）"
+  ],
+  "claude-mem": [
+    "C",
+    "核心",
+    "跨 session 持久記憶，自動擷取、壓縮、注入"
+  ],
+  "colleague-skill": [
+    "A",
+    "參考",
+    "把某人的思考方式蒸餾成可重用 skill"
+  ],
+  "AFFiNE": [
+    "D",
+    "參考",
+    "Notion＋Miro 開源替代（可自架知識庫）"
+  ],
+  "Trail-Code": [
+    "C",
+    "參考",
+    "團隊多 agent 共享的程式碼地圖"
+  ],
+  "skills-security": [
+    "J",
+    "參考",
+    "Trail of Bits 的安全研究／漏洞偵測／稽核 skills"
+  ],
+  "archify": [
+    "E",
+    "參考",
+    "想法／計畫／程式碼轉互動圖或一頁式答案"
+  ],
+  "claw-code": [
+    "L",
+    "可轉星",
+    "由 agent 維護的 Rust 博物館展品（實驗）"
+  ],
+  "agent-browser": [
+    "G",
+    "核心",
+    "Vercel 的瀏覽器自動化 CLI，給 agent 用"
+  ],
+  "agent-skills-2": [
+    "A",
+    "核心",
+    "Vercel 官方 skills 集，前端場景最直接"
+  ],
+  "skills-2": [
+    "A",
+    "核心",
+    "npx skills 安裝器，管理與安裝所有 skill 的入口"
+  ],
+  "vibefast-docs": [
+    "K",
+    "可轉星",
+    "用 AI＋Cloudflare 做 MVP 的 25 堂課"
+  ],
+  "codex-talking-head-video-editor": [
+    "F",
+    "可轉星",
+    "Codex 自動安裝的 Talking Head 剪輯教學"
+  ],
+  "gemini-voyager": [
+    "G",
+    "可轉星",
+    "Gemini／ChatGPT／Claude 網頁增強套件"
+  ],
+  "reel-scout": [
+    "G",
+    "參考",
+    "把短影音網址拆成可查詢的結構化資料"
+  ],
+  "openchatx-mcp": [
+    "B",
+    "參考",
+    "把 ChatGPT 變成可操作本機的 agent runtime"
+  ],
+  "awesome-agentic-ai-zh": [
+    "K",
+    "參考",
+    "三語 agentic AI 學習路線圖"
+  ],
+  "janson-skill": [
+    "A",
+    "釋放",
+    "空 repo、0 星、無說明，可直接刪"
+  ],
+  "anatomy": [
+    "E",
+    "核心",
+    "等角機械／系統插畫 skill（SVG＋可選 3D）"
+  ],
+  "codex-with-chatgpt": [
+    "B",
+    "可轉星",
+    "ChatGPT 負責規劃、Codex 負責執行"
+  ],
+  "papercraft": [
+    "F",
+    "參考",
+    "手作剪紙風格做遊戲／場景／動畫"
+  ],
+  "skillry-skills": [
+    "A",
+    "參考",
+    "87 個創意 skills（B-roll／產品短片／發布素材）"
+  ],
+  "execution-proofs": [
+    "J",
+    "參考",
+    "驗證 agent「已完成」宣稱的產物是否真的存在"
+  ],
+  "soplint": [
+    "J",
+    "參考",
+    "檢查 agent 工作紀律（不是程式碼）的 lint"
+  ],
+  "DuDuClaw": [
+    "B",
+    "參考",
+    "把 coding CLI 變成 LINE／Telegram／Discord 上的 AI 員工"
+  ],
+  "open-slidex": [
+    "E",
+    "可轉星",
+    "本機優先的簡報編輯工具"
+  ],
+  "Product-Manager-Skills": [
+    "A",
+    "參考",
+    "產品經理的 skills 框架，寫 PRD／排優先序時參考"
+  ],
+  "ast-grep": [
+    "I",
+    "參考",
+    "Rust 寫的程式碼結構搜尋與改寫 CLI，批次重構用"
+  ],
+  "effect": [
+    "I",
+    "可轉星",
+    "TypeScript 函式式執行環境，非目前技術棧"
+  ],
+  "forma": [
+    "F",
+    "參考",
+    "純 Rust 的 headless 3D 建模引擎，讓 agent 生成 3D 場景"
+  ],
+  "humanlayer": [
+    "B",
+    "參考",
+    "多人協作的 coding agent 工作區"
+  ],
+  "icm-architect": [
+    "A",
+    "參考",
+    "把流程／問題設計成 ICM 工作區結構的 skill"
+  ],
+  "pdf-inspector": [
+    "D",
+    "參考",
+    "PDF 檢查、分類與文字擷取（firecrawl 出品）"
+  ],
+  "pob4agents": [
+    "L",
+    "可轉星",
+    "讓 AI 操作 Path of Building 算流亡黯道流派"
+  ]
+}

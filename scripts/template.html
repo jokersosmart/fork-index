@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fork Index · jokersosmart</title>
+<style>
+  :root{
+    --bg:#f7f7f5; --card:#fff; --ink:#1b1b19; --muted:#6b6b66; --line:#e3e2dd;
+    --accent:#2f5d50; --accent-soft:#e7efe9;
+    --core:#1f6f4a; --core-bg:#e3f2ea;
+    --ref:#3a4a6b; --ref-bg:#e8ecf5;
+    --star:#8a5a00; --star-bg:#f6edda;
+    --drop:#8c2f2f; --drop-bg:#f6e3e3;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:"Inter","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:40px 24px 80px}
+  header h1{font-size:30px;margin:0 0 6px;letter-spacing:-.5px}
+  header p{margin:0;color:var(--muted);font-size:14px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:26px 0 30px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .stat b{display:block;font-size:24px;letter-spacing:-.5px}
+  .stat span{font-size:12px;color:var(--muted)}
+  .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+  input[type=search]{flex:1 1 280px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;
+       font-size:14px;background:var(--card);color:var(--ink)}
+  input[type=search]:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+  select{padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);
+       font-size:14px;color:var(--ink)}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+  .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 11px;
+        font-size:12.5px;cursor:pointer;color:var(--muted);transition:.15s}
+  .chip:hover{border-color:#c9c8c1}
+  .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .chip .n{opacity:.65;margin-left:4px}
+  table{width:100%;border-collapse:collapse;table-layout:fixed;background:var(--card);border:1px solid var(--line);
+        border-radius:10px;overflow:hidden;font-size:13.5px}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#fbfbfa;font-weight:600;font-size:12px;color:var(--muted);letter-spacing:.3px;
+     position:sticky;top:0;cursor:pointer;user-select:none;white-space:nowrap}
+  th:hover{color:var(--ink)}
+  tr:last-child td{border-bottom:none}
+  tbody tr:hover{background:#fafaf8}
+  td.repo{font-weight:600;overflow-wrap:anywhere}
+  td.repo a{color:var(--ink);text-decoration:none;border-bottom:1px solid #d8d7d1}
+  td.repo a:hover{border-color:var(--accent);color:var(--accent)}
+  .tag{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:6px;white-space:nowrap}
+  .t-核心{color:var(--core);background:var(--core-bg)}
+  .t-參考{color:var(--ref);background:var(--ref-bg)}
+  .t-可轉星{color:var(--star);background:var(--star-bg)}
+  .t-釋放{color:var(--drop);background:var(--drop-bg)}
+  .cat{color:var(--muted);font-size:11.5px;line-height:1.35}
+  .note{color:#33332f;line-height:1.5;overflow-wrap:anywhere}
+  .meta{color:var(--muted);font-size:12px;white-space:nowrap}
+  .parent a{color:var(--muted);text-decoration:none;font-size:12px}
+  .parent a:hover{color:var(--accent)}
+  .num{text-align:right;font-variant-numeric:tabular-nums}
+  .dim{color:#a5a49e}
+  footer{margin-top:26px;color:var(--muted);font-size:12px;line-height:1.7}
+  @media (max-width:720px){
+    .wrap{padding:24px 14px 60px}
+    th:nth-child(5),td:nth-child(5),th:nth-child(7),td:nth-child(7){display:none}
+    header h1{font-size:24px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Fork Index</h1>
+    <p id="sub"></p>
+  </header>
+  <div class="stats" id="stats"></div>
+
+  <div class="controls">
+    <input id="q" type="search" placeholder="搜尋專案名稱、用途、上游…（例如 影片、記憶、ppt、zh-tw）">
+    <select id="action">
+      <option value="">全部處置</option>
+    </select>
+    <select id="sort">
+      <option value="action">依處置</option>
+      <option value="stars">依星數</option>
+      <option value="date">依加入時間</option>
+      <option value="name">依名稱</option>
+    </select>
+  </div>
+  <div class="chips" id="chips"></div>
+
+  <table>
+    <thead>
+      <colgroup>
+        <col style="width:150px"><col style="width:104px"><col style="width:70px"><col>
+        <col style="width:150px"><col style="width:62px"><col style="width:82px"><col style="width:88px">
+      </colgroup>
+      <tr>
+        <th>專案</th><th>分類</th><th>處置</th><th>用途</th>
+        <th>上游</th><th class="num">星</th><th>語言</th><th>加入</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <footer>
+    <div>處置說明：<b>核心</b> 本季就該跑一次 · <b>參考</b> 需要時再查 · <b>可轉星</b> 零差異且非必要，可刪 fork 改 star · <b>釋放</b> 失效或已遷移，建議刪除。</div>
+    <div>資料由 scripts/sync.py 自動產生；用途說明來自 data/curation.json 的人工註記。</div>
+  </footer>
+</div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const ACTIONS = ["核心","參考","可轉星","釋放"];
+const actionRank = a => ACTIONS.indexOf(a);
+
+document.getElementById('sub').textContent =
+  `${DATA.login} · ${DATA.stats.total} 個 fork · 最後同步 ${DATA.generated}`;
+
+const stats = [
+  ['Fork 總數', DATA.stats.total],
+  ['純書籤（零改動）', DATA.stats.untouched],
+  ['本月新增', DATA.stats.this_month],
+  ['已失效', DATA.stats.blocked],
+  ['上游星數中位數', DATA.stats.median_stars >= 1000 ? (DATA.stats.median_stars/1000).toFixed(1)+'k' : DATA.stats.median_stars],
+];
+document.getElementById('stats').innerHTML = stats.map(([k,v]) =>
+  `<div class="stat"><b>${v}</b><span>${k}</span></div>`).join('');
+
+const actionSel = document.getElementById('action');
+ACTIONS.forEach(a => {
+  const n = DATA.forks.filter(f => f.a === a).length;
+  actionSel.insertAdjacentHTML('beforeend', `<option value="${a}">${a}（${n}）</option>`);
+});
+
+let activeCat = '';
+const chips = document.getElementById('chips');
+const catCount = {};
+DATA.forks.forEach(f => catCount[f.c] = (catCount[f.c]||0)+1);
+chips.insertAdjacentHTML('beforeend',
+  `<button class="chip on" data-cat="">全部<span class="n">${DATA.forks.length}</span></button>`);
+Object.entries(DATA.categories).forEach(([code, c]) => {
+  if (!catCount[code]) return;
+  chips.insertAdjacentHTML('beforeend',
+    `<button class="chip" data-cat="${code}">${c.name}<span class="n">${catCount[code]}</span></button>`);
+});
+chips.addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  chips.querySelectorAll('.chip').forEach(x => x.classList.remove('on'));
+  b.classList.add('on'); activeCat = b.dataset.cat; render();
+});
+
+const stars = n => n == null ? '—' : n >= 1000 ? (n/1000).toFixed(1).replace('.0','')+'k' : String(n);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+
+function render(){
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const act = actionSel.value;
+  const sort = document.getElementById('sort').value;
+  let list = DATA.forks.filter(f => {
+    if (activeCat && f.c !== activeCat) return false;
+    if (act && f.a !== act) return false;
+    if (!q) return true;
+    return [f.r, f.n, f.p, f.l, DATA.categories[f.c]?.name, f.a]
+      .join(' ').toLowerCase().includes(q);
+  });
+  const cmp = {
+    action: (a,b) => actionRank(a.a)-actionRank(b.a) || (b.s||0)-(a.s||0),
+    stars: (a,b) => (b.s||0)-(a.s||0),
+    date: (a,b) => b.d.localeCompare(a.d),
+    name: (a,b) => a.r.toLowerCase().localeCompare(b.r.toLowerCase()),
+  }[sort];
+  list.sort(cmp);
+  document.getElementById('rows').innerHTML = list.map(f => `
+    <tr>
+      <td class="repo"><a href="${f.u}" target="_blank" rel="noopener">${esc(f.r)}</a></td>
+      <td class="cat">${esc(DATA.categories[f.c]?.name || (f.st==='blocked' ? '已失效' : '待分類'))}</td>
+      <td><span class="tag t-${f.a}">${f.a}</span></td>
+      <td class="note">${esc(f.n)}</td>
+      <td class="parent">${f.pu ? `<a href="${f.pu}" target="_blank" rel="noopener">${esc(f.p)}</a>` : '<span class="dim">—</span>'}</td>
+      <td class="num">${stars(f.s)}</td>
+      <td class="meta">${esc(f.l || '—')}</td>
+      <td class="meta">${f.d}</td>
+    </tr>`).join('') || `<tr><td colspan="8" class="dim" style="padding:24px">沒有符合的結果</td></tr>`;
+  document.querySelector('footer').dataset.count = list.length;
+}
+['q','action','sort'].forEach(id => document.getElementById(id).addEventListener('input', render));
+render();
+</script>
+</body>
+</html>
