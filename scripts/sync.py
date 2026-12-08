@@ -334,7 +334,11 @@ def write_readme_block(data: dict) -> None:
     counts = {"total": s["total"], "untouched": s["untouched"], "blocked": s["blocked"],
               "core": len(core), "ref": len([f for f in forks if f["action"] == "參考"]),
               "star": len([f for f in forks if f["action"] == "可轉星"]),
-              "drop": len([f for f in forks if f["action"] == "釋放"])}
+              "drop": len([f for f in forks if f["action"] == "釋放"]),
+              "this_month": s["this_month"],
+              "ab": len([f for f in forks if f["cat"] in ("A", "B")]),
+              "ef": len([f for f in forks if f["cat"] in ("E", "F")]),
+              "h": len([f for f in forks if f["cat"] == "H"])}
     for k, v in counts.items():
         merged = merged.replace("{{" + k + "}}", str(v))
     README.write_text(merged, encoding="utf-8")

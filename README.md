@@ -12,11 +12,11 @@ fork 清單本身在 GitHub 上只有一個用途——**藏東西**。按時間
 
 **一、幾乎沒有 fork 是真的 fork。** 196 個裡面有 191 個與上游零差異（`ahead_by = 0`），代表你從未在上面寫過一行程式。唯一的例外是 `TokenUsageInsights`（+1 commit）。也就是說，fork 對你目前的意義約等於「按了 star 但更難找」。
 
-**二、累積速度遠高於消化速度。** 2026 年 12 月前 7 天就新增 42 個，11 月 26 個，8 月 28 個。這不是壞事——它代表你資訊吸收的速度很快——但代價是清單越長、回頭找的成本越高，最後的結果就是全部都不看。
+**二、累積速度遠高於消化速度。** 2026 年 12 月前 7 天就新增 50 個，11 月 26 個，8 月 28 個。這不是壞事——它代表你資訊吸收的速度很快——但代價是清單越長、回頭找的成本越高，最後的結果就是全部都不看。
 
 **三、已經開始出現失效與重複。** 2 個 repo 被 DMCA 下架（`VIctory`、`xcl`）、1 個上游已停更超過一年、2 個上游已退役或遷移（`video-autopilot-kit`、`resume-skills`）。另外有 6 個名字長得像 `agent-skills`、`agent-skills-1`、`agent-skills-2`、`skills`、`skills-1`、`skills-2`，因為 GitHub 在重名時自動加後綴——這正是「沒有索引」的症狀。
 
-**四、主題其實高度集中。** 60 個集中在 agent skills 與 coding agent 周邊，35 個在內容生產（影片、設計、簡報），19 個在中文寫作與社群。這代表分類是可行的，而且分完之後你會看到一條很清楚的線：**你在為「用 AI 做事」累積工具箱**。
+**四、主題其實高度集中。** 62 個集中在 agent skills 與 coding agent 周邊，36 個在內容生產（影片、設計、簡報），12 個在寫作與社群。這代表分類是可行的，而且分完之後你會看到一條很清楚的線：**你在為「用 AI 做事」累積工具箱**。
 
 <!-- INDEX:BEGIN -->
 
@@ -148,14 +148,17 @@ fork 清單本身在 GitHub 上只有一個用途——**藏東西**。按時間
 | 路徑 | 內容 |
 | --- | --- |
 | `README.md` | 診斷、使用方式、儀表板與核心清單（儀表板區塊由腳本產生） |
-| `docs/CATALOG.md` | 188 筆完整清單，依 12 類排列，含上游、星數、語言、加入日期、自有改動 |
+| `docs/CATALOG.md` | 196 筆完整清單，依 12 類排列，含上游、星數、語言、加入日期、自有改動 |
 | `data/curation.json` | **唯一需要手工維護的檔案**：分類、處置、一句話用途 |
 | `data/forks.json` | 同步後的完整原始資料（機器可讀） |
 | `data/forks.csv` | 同資料的表格版，可直接丟進 Excel／Notion／Sheets |
 | `docs/index.html` | 單檔儀表板，可搜尋、可篩選；同時是 GitHub Pages 的首頁 |
 | `scripts/sync.py` | 同步與產生器；`--offline` 可只用現有資料重生 |
 | `scripts/template.html` | 儀表板模板 |
-| `.github/workflows/sync.yml` | 每月自動同步 |
+| `scripts/chart.py` | 產生 `docs/overview.png` 統計圖 |
+| `scripts/prune.sh` | 列出可清理的 fork（預設只印指令，不執行） |
+| `.github/workflows/sync.yml` | 每月自動同步（需設定 `FORK_SYNC_TOKEN`） |
+| `.github/workflows/pages.yml` | 把 `docs/` 部署成 GitHub Pages |
 
 ## 分類與處置的定義
 

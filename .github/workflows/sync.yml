@@ -16,13 +16,27 @@ jobs:
 
       # GITHUB_TOKEN 只能看到本 repo，列舉使用者所有 fork 需要一組有 repo 讀取權限的 PAT。
       # 在 Settings → Secrets and variables → Actions 新增 FORK_SYNC_TOKEN。
+      - name: Check token
+        id: token
+        env:
+          FORK_SYNC_TOKEN: ${{ secrets.FORK_SYNC_TOKEN }}
+        run: |
+          if [ -z "$FORK_SYNC_TOKEN" ]; then
+            echo "::warning::尚未設定 FORK_SYNC_TOKEN（需要一組有 repo 讀取權限的 PAT），本月跳過同步。"
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Sync from GitHub
+        if: steps.token.outputs.ready == 'true'
         env:
           GH_TOKEN: ${{ secrets.FORK_SYNC_TOKEN }}
         run: |
           python3 scripts/sync.py --login "${{ github.repository_owner }}"
 
       - name: Commit changes
+        if: steps.token.outputs.ready == 'true'
         run: |
           if git diff --quiet; then
             echo "no changes"
