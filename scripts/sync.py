@@ -315,11 +315,23 @@ def write_readme_block(data: dict) -> None:
              "## 分類總覽", "",
              "| 分類 | 數量 | 核心 | 範圍 |", "| --- | ---: | ---: | --- |"]
     lines += cat_rows
+    cards = {}
+    for p in (ROOT / "docs" / "cards").glob("[0-9]*-*.md"):
+        num, _, slug = p.stem.partition("-")
+        cards[slug] = (num, f"docs/cards/{p.name}")
+
     lines += ["", "## 核心清單：本季要真的跑一次", "",
+              "每個核心項目都有一張卡：一句話、兩個決策問題、它在哪一層、起手式與風險。卡表見 [docs/cards](docs/cards/README.md)。", "",
               "| 專案 | 用途 | 上游 | 星 |", "| --- | --- | --- | ---: |"]
     for f in core:
         parent = f"[{short_parent(f['parent_url'])}]({f['parent_url']})" if f["parent_url"] else "—"
-        lines.append(f"| [{f['repo']}]({f['url']}) | {md_escape(f['note'])} | {parent} | {fmt_stars(f['stars'])} |")
+        slug = f["repo"].lower().replace("_", "-")
+        if slug in cards:
+            num, path = cards[slug]
+            name = f"[{f['repo']}]({path}) <sub>卡 {num}</sub>"
+        else:
+            name = f"[{f['repo']}]({f['url']})"
+        lines.append(f"| {name} | {md_escape(f['note'])} | {parent} | {fmt_stars(f['stars'])} |")
     if data.get("uncurated"):
         lines += ["", "## 待分類（新 fork，請補上分類）", ""]
         lines += [f"- [ ] {n}" for n in data["uncurated"]]
