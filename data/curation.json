@@ -997,5 +997,10 @@
     "E",
     "參考",
     "講稿或大綱變成電影感 3D 簡報，輸出單一離線 HTML（Claude Code skill + engine）"
+  ],
+  "ai-design-skills": [
+    "E",
+    "參考",
+    "落地頁與 Figma 設計規則包，讓 AI 產出不像 AI 的頁面（landing-page-design、figma-designer）"
   ]
 }
