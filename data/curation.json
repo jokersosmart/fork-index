@@ -992,5 +992,10 @@
     "K",
     "參考",
     "0voice 千套 AI/ML 專案清單：入門／提升／畢設／面試四級，選題與面試素材用"
+  ],
+  "cinematic-deck": [
+    "E",
+    "參考",
+    "講稿或大綱變成電影感 3D 簡報，輸出單一離線 HTML（Claude Code skill + engine）"
   ]
 }

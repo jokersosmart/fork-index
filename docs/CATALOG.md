@@ -1,4 +1,4 @@
-# 完整清單（197 個 fork）
+# 完整清單（198 個 fork）
 
 自動產生於 2026-12-09。依分類排列，同類再依處置建議與星數排序。
 
@@ -24,8 +24,8 @@ Skill 包、方法論、代理團隊與規格驅動開發
 | [ponytail](https://github.com/jokersosmart/ponytail) | 參考 | 讓 agent 用「最懶資深工程師」思維，少寫冗碼 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 207.5k | JavaScript | 2026-12-02 | 2026-11-22 | 無 |
 | [agency-agents](https://github.com/jokersosmart/agency-agents) | 參考 | 一整套有分工與交付物的 AI 代理團隊 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 173.8k | Shell | 2026-07-03 | 2026-12-03 | 無 |
 | [gstack](https://github.com/jokersosmart/gstack) | 參考 | 讓 agent 寫的碼可信任：審查／QA／防呆／帶證據的 PR | [garrytan/gstack](https://github.com/garrytan/gstack) | 143k | TypeScript | 2026-12-02 | 2026-12-09 | 無 |
-| [agent-skills-1](https://github.com/jokersosmart/agent-skills-1) | 參考 | Addy Osmani 的工程師級 skills，重流程與品質 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 123.6k | JavaScript | 2026-12-02 | 2026-12-03 | 無 |
-| [i-have-adhd](https://github.com/jokersosmart/i-have-adhd) | 參考 | 逼 agent 先給答案再解釋，縮短輸出 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 65.6k | Python | 2026-07-21 | 2026-12-09 | 無 |
+| [agent-skills-1](https://github.com/jokersosmart/agent-skills-1) | 參考 | Addy Osmani 的工程師級 skills，重流程與品質 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 123.7k | JavaScript | 2026-12-02 | 2026-12-03 | 無 |
+| [i-have-adhd](https://github.com/jokersosmart/i-have-adhd) | 參考 | 逼 agent 先給答案再解釋，縮短輸出 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 65.7k | Python | 2026-07-21 | 2026-12-09 | 無 |
 | [BMAD-METHOD](https://github.com/jokersosmart/BMAD-METHOD) | 參考 | 敏捷 AI 開發方法論（PM／架構／開發角色分工） | [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | 56.4k | Python | 2026-10-02 | 2026-12-09 | 無 |
 | [awesome-copilot](https://github.com/jokersosmart/awesome-copilot) | 參考 | GitHub 官方 Copilot 指令／agent／skill 社群集 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42k | JavaScript | 2026-04-09 | 2026-12-09 | 無 |
 | [colleague-skill](https://github.com/jokersosmart/colleague-skill) | 參考 | 把某人的思考方式蒸餾成可重用 skill | [titanwings/distilly](https://github.com/titanwings/distilly) | 27.1k | Python | 2026-04-19 | 2026-10-13 | 無 |
@@ -55,8 +55,8 @@ harness、CLI 代理、多模型路由、用量監控、審查介面
 | 專案 | 處置 | 用途 | 上游 | 星 | 語言 | 建立 | 上游更新 | 自有改動 |
 | --- | --- | --- | --- | ---: | --- | --- | --- | ---: |
 | [ecc](https://github.com/jokersosmart/ecc) | 參考 | Agent harness 效能優化：skills／本能／記憶／安全 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 319.8k | JavaScript | 2026-11-05 | 2026-12-07 | 無 |
-| [orca](https://github.com/jokersosmart/orca) | 參考 | 用自己的訂閱跑一整隊 bot | [stablyai/orca](https://github.com/stablyai/orca) | 167.8k | TypeScript | 2026-10-25 | 2026-12-09 | 無 |
-| [t3code](https://github.com/jokersosmart/t3code) | 參考 | 從任何電腦或手機操控 Claude Code／Codex | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 93.9k | TypeScript | 2026-11-28 | 2026-12-09 | 無 |
+| [orca](https://github.com/jokersosmart/orca) | 參考 | 用自己的訂閱跑一整隊 bot | [stablyai/orca](https://github.com/stablyai/orca) | 168k | TypeScript | 2026-10-25 | 2026-12-09 | 無 |
+| [t3code](https://github.com/jokersosmart/t3code) | 參考 | 從任何電腦或手機操控 Claude Code／Codex | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 94k | TypeScript | 2026-11-28 | 2026-12-09 | 無 |
 | [openinterpreter](https://github.com/jokersosmart/openinterpreter) | 參考 | 給開源模型的 coding agent | [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 69k | Rust | 2026-07-18 | 2026-12-09 | 無 |
 | [CLIProxyAPI](https://github.com/jokersosmart/CLIProxyAPI) | 參考 | 把各家 CLI 包成統一 API，多模型代理的樞紐 | [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 60.3k | Go | 2026-07-22 | 2026-12-09 | 無 |
 | [harness2](https://github.com/jokersosmart/harness2) | 參考 | Google Research 的 agent harness（無說明，待讀 README） | [google-research/harness2](https://github.com/google-research/harness2) | 27.6k | Python | 2026-12-04 | 2026-11-02 | 無 |
@@ -95,7 +95,7 @@ harness、CLI 代理、多模型路由、用量監控、審查介面
 | [headroom](https://github.com/jokersosmart/headroom) | 核心 | 送進 LLM 前壓縮工具輸出／日誌／RAG，省約 20% token | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81.8k | Python | 2026-12-02 | 2026-12-09 | 無 |
 | [graphify](https://github.com/jokersosmart/graphify) | 參考 | 把 code／文件／SQL／PDF 變成可查詢知識圖 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 158.8k | Python | 2026-04-10 | 2026-12-09 | — |
 | [caveman](https://github.com/jokersosmart/caveman) | 參考 | 讓 agent 話少 token 少：skill＋本機代理 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 125.7k | Go | 2026-12-02 | 2026-12-08 | 無 |
-| [Understand-Anything](https://github.com/jokersosmart/Understand-Anything) | 參考 | 把程式碼變成可探索的互動知識圖 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 95.9k | TypeScript | 2026-12-02 | 2026-12-08 | 無 |
+| [Understand-Anything](https://github.com/jokersosmart/Understand-Anything) | 參考 | 把程式碼變成可探索的互動知識圖 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 96k | TypeScript | 2026-12-02 | 2026-12-08 | 無 |
 | [codegraph](https://github.com/jokersosmart/codegraph) | 參考 | 預先索引的程式碼知識圖，隨改動同步 | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 79.9k | TypeScript | 2026-10-23 | 2026-12-09 | 無 |
 | [hindsight](https://github.com/jokersosmart/hindsight) | 參考 | 會從經驗學習的 agent 記憶 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 66.9k | Python | 2026-09-30 | 2026-12-09 | 無 |
 | [codebase-memory-mcp](https://github.com/jokersosmart/codebase-memory-mcp) | 參考 | 程式碼＋文件＋基礎設施的持久記憶 MCP | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 49.8k | C | 2026-12-02 | 2026-12-08 | 無 |
@@ -119,7 +119,7 @@ harness、CLI 代理、多模型路由、用量監控、審查介面
 | [pdf-inspector](https://github.com/jokersosmart/pdf-inspector) | 參考 | PDF 檢查、分類與文字擷取（firecrawl 出品） | [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector) | 20.3k | Rust | 2026-12-07 | 2026-12-03 | 無 |
 | [liteparse](https://github.com/jokersosmart/liteparse) | 參考 | LlamaIndex 的快速文件解析器 | [run-llama/liteparse](https://github.com/run-llama/liteparse) | 13.6k | Rust | 2026-05-29 | 2026-12-09 | 無 |
 
-## 設計、圖表與簡報（16）
+## 設計、圖表與簡報（17）
 
 架構圖、簡報、UI/UX 與視覺設計
 
@@ -128,17 +128,18 @@ harness、CLI 代理、多模型路由、用量監控、審查介面
 | [ppt-master](https://github.com/jokersosmart/ppt-master) | 核心 | 文件或主題轉成原生 PowerPoint（形狀／轉場／動畫） | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 83.4k | Python | 2026-12-02 | 2026-12-09 | 無 |
 | [anatomy](https://github.com/jokersosmart/anatomy) | 核心 | 等角機械／系統插畫 skill（SVG＋可選 3D） | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 30.9k | JavaScript | 2026-12-07 | 2026-10-18 | 無 |
 | [ui-ux-pro-max-skill](https://github.com/jokersosmart/ui-ux-pro-max-skill) | 參考 | 跨平台 UI/UX 設計智能 skill | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 161.4k | Python | 2026-12-02 | 2026-12-09 | 無 |
-| [taste-skill](https://github.com/jokersosmart/taste-skill) | 參考 | 給 agent 設計品味：美術指導＋參考圖＋瀏覽器驗證 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 127.3k | JavaScript | 2026-12-02 | 2026-12-04 | 無 |
+| [taste-skill](https://github.com/jokersosmart/taste-skill) | 參考 | 給 agent 設計品味：美術指導＋參考圖＋瀏覽器驗證 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 127.4k | JavaScript | 2026-12-02 | 2026-12-04 | 無 |
 | [impeccable](https://github.com/jokersosmart/impeccable) | 參考 | 給 agent 的設計語彙：polish／bolder／critique／audit | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 124.3k | Rust | 2026-12-02 | 2026-12-09 | 無 |
 | [archify](https://github.com/jokersosmart/archify) | 參考 | 想法／計畫／程式碼轉互動圖或一頁式答案 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 106.5k | JavaScript | 2026-08-28 | 2026-12-09 | 無 |
-| [diagram-design](https://github.com/jokersosmart/diagram-design) | 參考 | 54 種編輯風格的圖表設計 skill | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 80.9k | HTML | 2026-08-19 | 2026-12-09 | 無 |
+| [diagram-design](https://github.com/jokersosmart/diagram-design) | 參考 | 54 種編輯風格的圖表設計 skill | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 81k | HTML | 2026-08-19 | 2026-12-09 | 無 |
 | [open-lovable](https://github.com/jokersosmart/open-lovable) | 參考 | 看到喜歡的網站就複刻成 React 應用 | [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable) | 29k | TypeScript | 2026-07-18 | 2026-10-09 | 無 |
 | [drawio-skill](https://github.com/jokersosmart/drawio-skill) | 參考 | 自然語言生成 draw.io 架構圖 | [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | 11.2k | Python | 2026-07-29 | 2026-12-05 | 無 |
 | [open-slide](https://github.com/jokersosmart/open-slide) | 參考 | 為 agent 而生的簡報框架 | [open-slide/open-slide](https://github.com/open-slide/open-slide) | 10.3k | TypeScript | 2026-08-13 | 2026-12-04 | 無 |
-| [Unlimited-SVG](https://github.com/jokersosmart/Unlimited-SVG) | 參考 | 圖片轉 SVG 向量化，做圖示與插畫素材 | [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | 4.2k | Python | 2026-12-07 | 2026-12-08 | 無 |
+| [Unlimited-SVG](https://github.com/jokersosmart/Unlimited-SVG) | 參考 | 圖片轉 SVG 向量化，做圖示與插畫素材 | [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | 4.3k | Python | 2026-12-07 | 2026-12-08 | 無 |
 | [open-diagram](https://github.com/jokersosmart/open-diagram) | 參考 | 會自我檢查排版的高密度架構圖 Python 元件 | [lukendeasy/open-diagram](https://github.com/lukendeasy/open-diagram) | 476 | Python | 2026-12-03 | 2026-11-25 | 無 |
 | [design-doc-mermaid](https://github.com/jokersosmart/design-doc-mermaid) | 參考 | 設計文件轉 Mermaid 圖的 skill | [SpillwaveSolutions/design-doc-mermaid](https://github.com/SpillwaveSolutions/design-doc-mermaid) | 195 | Python | 2026-06-17 | 2026-08-24 | 無 |
 | [blueprint](https://github.com/jokersosmart/blueprint) | 參考 | 一句話描述技術棧就出可審查的架構圖 | [smilewilson1999/blueprint](https://github.com/smilewilson1999/blueprint) | 60 | JavaScript | 2026-11-05 | 2026-11-09 | 無 |
+| [cinematic-deck](https://github.com/jokersosmart/cinematic-deck) | 參考 | 講稿或大綱變成電影感 3D 簡報，輸出單一離線 HTML（Claude Code skill + engine） | [romanticamaj/cinematic-deck](https://github.com/romanticamaj/cinematic-deck) | 2 | JavaScript | 2026-12-09 | 2026-12-09 | 無 |
 | [sprite-stacking](https://github.com/jokersosmart/sprite-stacking) | 可轉星 | 四視角像素圖轉可旋轉偽 3D，遊戲素材用 | [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking) | 2.1k | HTML | 2026-12-06 | 2026-11-28 | 無 |
 | [open-slidex](https://github.com/jokersosmart/open-slidex) | 可轉星 | 本機優先的簡報編輯工具 | [zz41354899/open-slidex](https://github.com/zz41354899/open-slidex) | 26 | TypeScript | 2026-08-27 | 2026-09-24 | 無 |
 
@@ -154,13 +155,13 @@ harness、CLI 代理、多模型路由、用量監控、審查介面
 | [OpenMontage](https://github.com/jokersosmart/OpenMontage) | 參考 | 開源代理式影片製作系統（12 條管線） | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 86.5k | Python | 2026-12-02 | 2026-12-08 | 無 |
 | [voicebox](https://github.com/jokersosmart/voicebox) | 參考 | 開源 AI 語音工作室：複製／聽寫／生成 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 62.2k | Python | 2026-06-22 | 2026-12-09 | 無 |
 | [GSAP](https://github.com/jokersosmart/GSAP) | 參考 | 高效能 JS 動畫庫，HTML 影片底層 | [greensock/GSAP](https://github.com/greensock/GSAP) | 32.1k | JavaScript | 2026-12-07 | 2026-11-04 | 無 |
-| [forma](https://github.com/jokersosmart/forma) | 參考 | 純 Rust 的 headless 3D 建模引擎，讓 agent 生成 3D 場景 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 14.4k | Rust | 2026-12-07 | 2026-12-09 | 無 |
+| [forma](https://github.com/jokersosmart/forma) | 參考 | 純 Rust 的 headless 3D 建模引擎，讓 agent 生成 3D 場景 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 14.5k | Rust | 2026-12-07 | 2026-12-09 | 無 |
 | [remotion-skills](https://github.com/jokersosmart/remotion-skills) | 參考 | Remotion 官方影片 skills（用 React 寫影片） | [remotion-dev/skills](https://github.com/remotion-dev/skills) | 9k | TypeScript | 2026-12-07 | 2026-12-07 | 無 |
 | [motion-design-skill](https://github.com/jokersosmart/motion-design-skill) | 參考 | 動態設計原則：timing／easing／編排 | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | 4.3k | — | 2026-12-07 | 2026-11-23 | 無 |
-| [papercraft](https://github.com/jokersosmart/papercraft) | 參考 | 手作剪紙風格做遊戲／場景／動畫 | [xikhar/papercraft](https://github.com/xikhar/papercraft) | 3.9k | JavaScript | 2026-12-06 | 2026-11-28 | 無 |
+| [papercraft](https://github.com/jokersosmart/papercraft) | 參考 | 手作剪紙風格做遊戲／場景／動畫 | [xikhar/papercraft](https://github.com/xikhar/papercraft) | 4k | JavaScript | 2026-12-06 | 2026-11-28 | 無 |
 | [claude-real-video](https://github.com/jokersosmart/claude-real-video) | 參考 | 讓 LLM 真的「看」影片：場景抽幀＋逐字稿 | [HUANGCHIHHUNGLeo/claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) | 2.4k | Python | 2026-07-04 | 2026-12-04 | 無 |
-| [clipy](https://github.com/jokersosmart/clipy) | 參考 | AI 原生螢幕錄影：邊錄邊講，agent 幫你剪 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 2.2k | Rust | 2026-12-07 | 2026-12-08 | 無 |
-| [video-explainer](https://github.com/jokersosmart/video-explainer) | 參考 | 任何主題／文件／網址轉 1 分鐘解說影片 | [petergyang/video-explainer](https://github.com/petergyang/video-explainer) | 823 | Python | 2026-12-06 | 2026-11-25 | 無 |
+| [clipy](https://github.com/jokersosmart/clipy) | 參考 | AI 原生螢幕錄影：邊錄邊講，agent 幫你剪 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 2.2k | Rust | 2026-12-07 | 2026-12-09 | 無 |
+| [video-explainer](https://github.com/jokersosmart/video-explainer) | 參考 | 任何主題／文件／網址轉 1 分鐘解說影片 | [petergyang/video-explainer](https://github.com/petergyang/video-explainer) | 824 | Python | 2026-12-06 | 2026-11-25 | 無 |
 | [QwenASRMiniTool](https://github.com/jokersosmart/QwenASRMiniTool) | 參考 | OpenVINO 加速的即時語音辨識與字幕 | [dseditor/QwenASRMiniTool](https://github.com/dseditor/QwenASRMiniTool) | 587 | Python | 2026-08-20 | 2026-11-15 | 無 |
 | [claude-animated-text](https://github.com/jokersosmart/claude-animated-text) | 參考 | 64 種中文文字動態展示＋MP4 輸出腳本 | [POUND0423/claude-animated-text](https://github.com/POUND0423/claude-animated-text) | 17 | HTML | 2026-11-15 | 2026-11-15 | 無 |
 | [pdoom-video](https://github.com/jokersosmart/pdoom-video) | 可轉星 | 純程式碼渲染的音樂 MV 範例 | [mexicat/pdoom-video](https://github.com/mexicat/pdoom-video) | 4.1k | TypeScript | 2026-09-28 | 2026-10-05 | 無 |
@@ -180,7 +181,7 @@ harness、CLI 代理、多模型路由、用量監控、審查介面
 | [agent-browser](https://github.com/jokersosmart/agent-browser) | 核心 | Vercel 的瀏覽器自動化 CLI，給 agent 用 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 55.9k | Rust | 2026-12-02 | 2026-12-08 | 無 |
 | [last30days-skill](https://github.com/jokersosmart/last30days-skill) | 參考 | 跨 Reddit／X／YT／TikTok 的社群研究 skill | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 82.6k | Python | 2026-12-02 | 2026-12-09 | 無 |
 | [chrome-devtools-mcp](https://github.com/jokersosmart/chrome-devtools-mcp) | 參考 | 讓 agent 直接操作 Chrome DevTools 除錯 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 62.5k | TypeScript | 2026-10-01 | 2026-12-09 | 無 |
-| [opencli](https://github.com/jokersosmart/opencli) | 參考 | 把任何網站變成 CLI，並用你已登入的瀏覽器 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 32.9k | JavaScript | 2026-04-09 | 2026-12-09 | 無 |
+| [opencli](https://github.com/jokersosmart/opencli) | 參考 | 把任何網站變成 CLI，並用你已登入的瀏覽器 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | 33k | JavaScript | 2026-04-09 | 2026-12-09 | 無 |
 | [apify-agent-skills](https://github.com/jokersosmart/apify-agent-skills) | 參考 | Apify 爬蟲平台的官方 skills，要大量抓資料時用 | [apify/agent-skills](https://github.com/apify/agent-skills) | 2.5k | JavaScript | 2026-11-06 | 2026-12-03 | 無 |
 | [reel-scout](https://github.com/jokersosmart/reel-scout) | 參考 | 把短影音網址拆成可查詢的結構化資料 | [vulture-s/reel-scout](https://github.com/vulture-s/reel-scout) | 8 | Python | 2026-08-31 | 2026-12-08 | 無 |
 | [gemini-voyager](https://github.com/jokersosmart/gemini-voyager) | 可轉星 | Gemini／ChatGPT／Claude 網頁增強套件 | [voyager-crew/voyager](https://github.com/voyager-crew/voyager) | 20.9k | TypeScript | 2026-02-24 | 2026-12-08 | 無 |
@@ -195,7 +196,7 @@ harness、CLI 代理、多模型路由、用量監控、審查介面
 | 專案 | 處置 | 用途 | 上游 | 星 | 語言 | 建立 | 上游更新 | 自有改動 |
 | --- | --- | --- | --- | ---: | --- | --- | --- | ---: |
 | [speak-human-tw](https://github.com/jokersosmart/speak-human-tw) | 核心 | 繁中去 AI 味改寫，抓 38 種 AI 寫作痕跡 | [Raymondhou0917/speak-human-tw](https://github.com/Raymondhou0917/speak-human-tw) | 1.3k | Python | 2026-08-04 | 2026-12-08 | 無 |
-| [humanizer](https://github.com/jokersosmart/humanizer) | 參考 | 移除英文 AI 寫作痕跡的基準線 skill | [blader/humanizer](https://github.com/blader/humanizer) | 78.5k | Python | 2026-12-02 | 2026-11-19 | 無 |
+| [humanizer](https://github.com/jokersosmart/humanizer) | 參考 | 移除英文 AI 寫作痕跡的基準線 skill | [blader/humanizer](https://github.com/blader/humanizer) | 78.6k | Python | 2026-12-02 | 2026-11-19 | 無 |
 | [marketingskills](https://github.com/jokersosmart/marketingskills) | 參考 | CRO／文案／SEO／成長的 marketing skills | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 65.3k | JavaScript | 2026-11-29 | 2026-12-09 | 無 |
 | [sepia](https://github.com/jokersosmart/sepia) | 參考 | 去 AI 味 skill，相容多種 agent | [Nanako0129/sepia](https://github.com/Nanako0129/sepia) | 4.1k | Python | 2026-08-28 | 2026-12-07 | 無 |
 | [claude-skill-social-post](https://github.com/jokersosmart/claude-skill-social-post) | 參考 | 學你的 FB 語氣並自動發到 FB／IG／Threads／X | [Hao0321/claude-skill-social-post](https://github.com/Hao0321/claude-skill-social-post) | 924 | JavaScript | 2026-06-11 | 2026-11-23 | 無 |
@@ -236,9 +237,9 @@ Git、WSL、代理、金流、Google Workspace、試算表
 | 專案 | 處置 | 用途 | 上游 | 星 | 語言 | 建立 | 上游更新 | 自有改動 |
 | --- | --- | --- | --- | ---: | --- | --- | --- | ---: |
 | [rea](https://github.com/jokersosmart/rea) | 參考 | 逆向工程工具（app 行為到原生二進位） | [morluto/rea](https://github.com/morluto/rea) | 494.1k | TypeScript | 2026-10-11 | 2026-12-09 | 無 |
-| [security-audit-skill](https://github.com/jokersosmart/security-audit-skill) | 參考 | Cloudflare 多階段安全稽核 skill，可重複套用 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 83.4k | JavaScript | 2026-12-07 | 2026-09-14 | 無 |
+| [security-audit-skill](https://github.com/jokersosmart/security-audit-skill) | 參考 | Cloudflare 多階段安全稽核 skill，可重複套用 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 83.5k | JavaScript | 2026-12-07 | 2026-09-14 | 無 |
 | [open-code-review](https://github.com/jokersosmart/open-code-review) | 參考 | 阿里開源的混合式程式碼審查工具 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 59k | Go | 2026-08-05 | 2026-12-09 | 無 |
-| [Claude-BugHunter](https://github.com/jokersosmart/Claude-BugHunter) | 參考 | 85 個技能的外部紅隊／漏洞挖掘包 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 36.8k | Python | 2026-11-28 | 2026-12-09 | 無 |
+| [Claude-BugHunter](https://github.com/jokersosmart/Claude-BugHunter) | 參考 | 85 個技能的外部紅隊／漏洞挖掘包 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 36.9k | Python | 2026-11-28 | 2026-12-09 | 無 |
 | [ARTEX](https://github.com/jokersosmart/ARTEX) | 參考 | 自主滲透測試系統，做資安驗證時參考 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 35.1k | Go | 2026-11-28 | 2026-12-08 | 無 |
 | [skills-security](https://github.com/jokersosmart/skills-security) | 參考 | Trail of Bits 的安全研究／漏洞偵測／稽核 skills | [trailofbits/skills](https://github.com/trailofbits/skills) | 8.7k | Python | 2026-08-20 | 2026-12-02 | 無 |
 | [herdr-reviewr](https://github.com/jokersosmart/herdr-reviewr) | 參考 | 在終端審 agent 的 diff 並把意見送回去 | [persiyanov/herdr-reviewr](https://github.com/persiyanov/herdr-reviewr) | 1.1k | Rust | 2026-10-10 | 2026-12-05 | 無 |
@@ -262,7 +263,7 @@ Git、WSL、代理、金流、Google Workspace、試算表
 | [awesome-2026-AI-Machine-Learning-1000Projects](https://github.com/jokersosmart/awesome-2026-AI-Machine-Learning-1000Projects) | 參考 | 0voice 千套 AI/ML 專案清單：入門／提升／畢設／面試四級，選題與面試素材用 | [0voice/awesome-2026-AI-Machine-Learning-1000Projects](https://github.com/0voice/awesome-2026-AI-Machine-Learning-1000Projects) | 277 | — | 2026-12-09 | 2026-03-23 | 無 |
 | [agentic-design-patterns](https://github.com/jokersosmart/agentic-design-patterns) | 參考 | 代理設計模式繁中讀本 | [doggy8088/Agentic-Design-Patterns](https://github.com/doggy8088/Agentic-Design-Patterns) | 163 | HTML | 2026-07-01 | 2026-07-01 | 無 |
 | [public-apis](https://github.com/jokersosmart/public-apis) | 可轉星 | 免費 API 大全，查資料用 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 503.8k | Python | 2026-08-19 | 2026-12-05 | 無 |
-| [craft-anything](https://github.com/jokersosmart/craft-anything) | 可轉星 | 拆解任何軟體怎麼運作，再自己做一個 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | 50.7k | Rust | 2026-11-05 | 2026-12-08 | 無 |
+| [craft-anything](https://github.com/jokersosmart/craft-anything) | 可轉星 | 拆解任何軟體怎麼運作，再自己做一個 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | 50.8k | Rust | 2026-11-05 | 2026-12-09 | 無 |
 | [ohmwork](https://github.com/jokersosmart/ohmwork) | 可轉星 | 可動手的電路模擬教學 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | 1.6k | TypeScript | 2026-12-07 | 2026-12-08 | 無 |
 | [awesome-typesafe-jev](https://github.com/jokersosmart/awesome-typesafe-jev) | 可轉星 | TypeSafe System One 資源彙整，非日常依賴 | [AbdelStark/awesome-typesafe-jev](https://github.com/AbdelStark/awesome-typesafe-jev) | 623 | HTML | 2026-10-10 | 2026-11-01 | 無 |
 | [vibefast-docs](https://github.com/jokersosmart/vibefast-docs) | 可轉星 | 用 AI＋Cloudflare 做 MVP 的 25 堂課 | [vibefast-app/vibefast-docs](https://github.com/vibefast-app/vibefast-docs) | 53 | — | 2026-04-30 | 2026-10-09 | 無 |
@@ -281,7 +282,7 @@ Git、WSL、代理、金流、Google Workspace、試算表
 | [nospeaker](https://github.com/jokersosmart/nospeaker) | 可轉星 | 讓 MacBook 觸控板震動發聲 | [os6/nospeaker](https://github.com/os6/nospeaker) | 2.4k | Swift | 2026-11-30 | 2026-11-24 | 無 |
 | [Light-Help](https://github.com/jokersosmart/Light-Help) | 可轉星 | 協助觀眾完成複雜操作的小工具集 | [Cotton059/Light-Help](https://github.com/Cotton059/Light-Help) | 959 | PowerShell | 2026-08-03 | 2026-11-28 | 無 |
 | [anyCreature](https://github.com/jokersosmart/anyCreature) | 可轉星 | 專案內即時生成角色／生物素材 | [Ariescar/anyCreature](https://github.com/Ariescar/anyCreature) | 492 | JavaScript | 2026-08-19 | 2026-11-25 | 無 |
-| [pob4agents](https://github.com/jokersosmart/pob4agents) | 可轉星 | 讓 AI 操作 Path of Building 算流亡黯道流派 | [exilemoulei/pob4agents](https://github.com/exilemoulei/pob4agents) | 361 | Python | 2026-12-07 | 2026-12-08 | 無 |
+| [pob4agents](https://github.com/jokersosmart/pob4agents) | 可轉星 | 讓 AI 操作 Path of Building 算流亡黯道流派 | [exilemoulei/pob4agents](https://github.com/exilemoulei/pob4agents) | 363 | Python | 2026-12-07 | 2026-12-08 | 無 |
 | [carnac](https://github.com/jokersosmart/carnac) | 可轉星 | 鍵盤按鍵視覺化，教學錄影用 | [doggy8088/carnac](https://github.com/doggy8088/carnac) | 66 | C# | 2026-10-12 | 2026-10-15 | 無 |
 | [landline-agent](https://github.com/jokersosmart/landline-agent) | 可轉星 | 讓 AI 幫你打市話（你批准後才撥號） | [luna61ouo/landline-agent](https://github.com/luna61ouo/landline-agent) | 36 | Python | 2026-12-07 | 2026-12-07 | 無 |
 | [codex-pet-willh](https://github.com/jokersosmart/codex-pet-willh) | 可轉星 | 保哥的 Codex 桌寵，趣味性 | [doggy8088/codex-pet-willh](https://github.com/doggy8088/codex-pet-willh) | 18 | Makefile | 2026-05-02 | 2026-10-22 | 無 |
