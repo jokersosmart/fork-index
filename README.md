@@ -1,6 +1,6 @@
 # Fork Index
 
-把 `jokersosmart` 底下 199 個 fork 變成一份查得到的工具目錄：每個 fork 都有一句「它是什麼、什麼時候該用它」，並依主題分成 12 類、依處置建議分成四級（核心／參考／可轉星／釋放）。
+把 `jokersosmart` 底下 201 個 fork 變成一份查得到的工具目錄：每個 fork 都有一句「它是什麼、什麼時候該用它」，並依主題分成 12 類、依處置建議分成四級（核心／參考／可轉星／釋放）。
 
 fork 清單本身在 GitHub 上只有一個用途——**藏東西**。按時間排序、只有名字、沒有筆記，於是你每次看到「這個好像以後用得上」就 fork 一次，卻永遠不會再點開第二次。這份索引的目標不是讓 fork 變漂亮，而是讓「以後用得上」有一個明確的定義：**知道在什麼情境下打開它，並在打開時知道第一步要做什麼**。
 
@@ -8,9 +8,9 @@ fork 清單本身在 GitHub 上只有一個用途——**藏東西**。按時間
 
 ## 診斷：問題不在數量，在於它們只是書籤
 
-盤點 199 個 fork 之後，有四件事值得先說清楚：
+盤點 201 個 fork 之後，有四件事值得先說清楚：
 
-**一、幾乎沒有 fork 是真的 fork。** 199 個裡面有 194 個與上游零差異（`ahead_by = 0`），代表你從未在上面寫過一行程式。唯一的例外是 `TokenUsageInsights`（+1 commit）。也就是說，fork 對你目前的意義約等於「按了 star 但更難找」。
+**一、幾乎沒有 fork 是真的 fork。** 201 個裡面有 196 個與上游零差異（`ahead_by = 0`），代表你從未在上面寫過一行程式。唯一的例外是 `TokenUsageInsights`（+1 commit）。也就是說，fork 對你目前的意義約等於「按了 star 但更難找」。
 
 **二、累積速度遠高於消化速度。** 2026 年 12 月前 7 天就新增 50 個，11 月 26 個，8 月 28 個。這不是壞事——它代表你資訊吸收的速度很快——但代價是清單越長、回頭找的成本越高，最後的結果就是全部都不看。
 
@@ -24,15 +24,15 @@ fork 清單本身在 GitHub 上只有一個用途——**藏東西**。按時間
 
 | 指標 | 數值 |
 | --- | --- |
-| Fork 總數 | 199 |
-| 與上游零差異（純書籤） | 194 |
-| 有自有改動 | 1 |
-| 本月新增 | 53 |
+| Fork 總數 | 201 |
+| 與上游零差異（純書籤） | 196 |
+| 有自有改動 | 0 |
+| 本月新增 | 55 |
 | 已失效（DMCA／無法存取） | 2 |
-| 上游星數中位數 | 6.5k |
+| 上游星數中位數 | 6.8k |
 | 上游已停更超過一年 | 1 |
 
-最後同步：2026-12-09
+最後同步：2026-12-11
 
 ## 分類總覽
 
@@ -45,10 +45,10 @@ fork 清單本身在 GitHub 上只有一個用途——**藏東西**。按時間
 | 設計、圖表與簡報 | 18 | 2 | 架構圖、簡報、UI/UX 與視覺設計 |
 | 影片、動態與語音 | 20 | 1 | 影片生成與剪輯、動態設計、語音、字幕 |
 | 瀏覽器、抓取與資料蒐集 | 12 | 3 | 瀏覽器自動化、爬取、社群資料研究 |
-| 寫作、行銷與社群 | 12 | 1 | 文案、SEO、去 AI 味、社群發文 |
+| 寫作、行銷與社群 | 13 | 1 | 文案、SEO、去 AI 味、社群發文 |
 | 開發環境與工程工具 | 15 | 0 | Git、WSL、代理、金流、Google Workspace、試算表 |
 | 安全、審查與品質 | 10 | 0 | 安全稽核、紅隊、程式碼審查、完成度驗證 |
-| 學習資源與清單 | 14 | 0 | 課程、路線圖、awesome 清單 |
+| 學習資源與清單 | 15 | 0 | 課程、路線圖、awesome 清單 |
 | 生活與實驗性小工具 | 14 | 0 | 桌面小工具、生活自動化、實驗性專案 |
 | 已失效 | 2 | 0 | DMCA 下架或無法存取 |
 
@@ -58,24 +58,24 @@ fork 清單本身在 GitHub 上只有一個用途——**藏東西**。按時間
 
 | 專案 | 用途 | 上游 | 星 |
 | --- | --- | --- | ---: |
-| [grill_me_skills](docs/cards/04-grill-me-skills.md) <sub>卡 04</sub> | Matt Pocock 的實戰 skills，直接可搬的 .agents 目錄 | [mattpocock/skills](https://github.com/mattpocock/skills) | 343.4k |
-| [superpowers](docs/cards/03-superpowers.md) <sub>卡 03</sub> | 最完整的 agent skills 框架與軟體開發方法論 | [obra/superpowers](https://github.com/obra/superpowers) | 335.3k |
-| [firecrawl](docs/cards/09-firecrawl.md) <sub>卡 09</sub> | 把網頁轉成 agent 可用資料的抓取基礎設施 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 218.6k |
-| [skills-1](docs/cards/02-skills-1.md) <sub>卡 02</sub> | Anthropic 官方 Agent Skills 範例，寫自訂 skill 的教科書 | [anthropics/skills](https://github.com/anthropics/skills) | 206.2k |
-| [Markitdown](docs/cards/10-markitdown.md) <sub>卡 10</sub> | 微軟文件轉 Markdown，處理資料的第一步 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 200.6k |
-| [claude-mem](docs/cards/11-claude-mem.md) <sub>卡 11</sub> | 跨 session 持久記憶，自動擷取、壓縮、注入 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 122.3k |
-| [Agent-Reach](docs/cards/07-agent-reach.md) <sub>卡 07</sub> | 一個 CLI 讀寫 X／Reddit／YT／GitHub／小紅書，免 API 費 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 119k |
-| [hyperframes](docs/cards/13-hyperframes.md) <sub>卡 13</sub> | HTML→影片框架，Manus 的 HTML 影片技能就靠它 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 97.8k |
-| [ppt-master](docs/cards/14-ppt-master.md) <sub>卡 14</sub> | 文件或主題轉成原生 PowerPoint（形狀／轉場／動畫） | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 83.5k |
-| [headroom](docs/cards/12-headroom.md) <sub>卡 12</sub> | 送進 LLM 前壓縮工具輸出／日誌／RAG，省約 20% token | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81.8k |
-| [agent-browser](docs/cards/08-agent-browser.md) <sub>卡 08</sub> | Vercel 的瀏覽器自動化 CLI，給 agent 用 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 56k |
-| [skills-2](docs/cards/01-skills-2.md) <sub>卡 01</sub> | npx skills 安裝器，管理與安裝所有 skill 的入口 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | 42.9k |
-| [agent-skills-2](docs/cards/05-agent-skills-2.md) <sub>卡 05</sub> | Vercel 官方 skills 集，前端場景最直接 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | 35.7k |
-| [anatomy](docs/cards/16-anatomy.md) <sub>卡 16</sub> | 等角機械／系統插畫 skill（SVG＋可選 3D） | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 31k |
-| [baoyu-skills](docs/cards/06-baoyu-skills.md) <sub>卡 06</sub> | 保哥系繁中 skills 集，語境最貼近你 | [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | 28.3k |
+| [grill_me_skills](docs/cards/04-grill-me-skills.md) <sub>卡 04</sub> | Matt Pocock 的實戰 skills，直接可搬的 .agents 目錄 | [mattpocock/skills](https://github.com/mattpocock/skills) | 344.8k |
+| [superpowers](docs/cards/03-superpowers.md) <sub>卡 03</sub> | 最完整的 agent skills 框架與軟體開發方法論 | [obra/superpowers](https://github.com/obra/superpowers) | 336.3k |
+| [firecrawl](docs/cards/09-firecrawl.md) <sub>卡 09</sub> | 把網頁轉成 agent 可用資料的抓取基礎設施 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 219.3k |
+| [skills-1](docs/cards/02-skills-1.md) <sub>卡 02</sub> | Anthropic 官方 Agent Skills 範例，寫自訂 skill 的教科書 | [anthropics/skills](https://github.com/anthropics/skills) | 207k |
+| [Markitdown](docs/cards/10-markitdown.md) <sub>卡 10</sub> | 微軟文件轉 Markdown，處理資料的第一步 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 200.9k |
+| [claude-mem](docs/cards/11-claude-mem.md) <sub>卡 11</sub> | 跨 session 持久記憶，自動擷取、壓縮、注入 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 122.6k |
+| [Agent-Reach](docs/cards/07-agent-reach.md) <sub>卡 07</sub> | 一個 CLI 讀寫 X／Reddit／YT／GitHub／小紅書，免 API 費 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 119.5k |
+| [hyperframes](docs/cards/13-hyperframes.md) <sub>卡 13</sub> | HTML→影片框架，Manus 的 HTML 影片技能就靠它 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 98.6k |
+| [ppt-master](docs/cards/14-ppt-master.md) <sub>卡 14</sub> | 文件或主題轉成原生 PowerPoint（形狀／轉場／動畫） | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 83.9k |
+| [headroom](docs/cards/12-headroom.md) <sub>卡 12</sub> | 送進 LLM 前壓縮工具輸出／日誌／RAG，省約 20% token | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81.9k |
+| [agent-browser](docs/cards/08-agent-browser.md) <sub>卡 08</sub> | Vercel 的瀏覽器自動化 CLI，給 agent 用 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | 56.1k |
+| [skills-2](docs/cards/01-skills-2.md) <sub>卡 01</sub> | npx skills 安裝器，管理與安裝所有 skill 的入口 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | 43.2k |
+| [agent-skills-2](docs/cards/05-agent-skills-2.md) <sub>卡 05</sub> | Vercel 官方 skills 集，前端場景最直接 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | 35.8k |
+| [anatomy](docs/cards/16-anatomy.md) <sub>卡 16</sub> | 等角機械／系統插畫 skill（SVG＋可選 3D） | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 31.2k |
+| [baoyu-skills](docs/cards/06-baoyu-skills.md) <sub>卡 06</sub> | 保哥系繁中 skills 集，語境最貼近你 | [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | 28.4k |
 | [speak-human-tw](docs/cards/15-speak-human-tw.md) <sub>卡 15</sub> | 繁中去 AI 味改寫，抓 38 種 AI 寫作痕跡 | [Raymondhou0917/speak-human-tw](https://github.com/Raymondhou0917/speak-human-tw) | 1.3k |
 
-> 完整 199 筆清單見 [docs/CATALOG.md](docs/CATALOG.md)；可搜尋儀表板見 [docs/index.html](docs/index.html)。
+> 完整 201 筆清單見 [docs/CATALOG.md](docs/CATALOG.md)；可搜尋儀表板見 [docs/index.html](docs/index.html)。
 <!-- INDEX:END -->
 
 ## 怎麼用這份索引
@@ -154,7 +154,7 @@ fork 清單本身在 GitHub 上只有一個用途——**藏東西**。按時間
 | `README.md` | 診斷、使用方式、儀表板與核心清單（儀表板區塊由腳本產生） |
 | `docs/cards/` | 16 張核心工具卡：決策問題、分層做法、起手式、風險 |
 | `docs/PLAYBOOK.md` | 使用手冊：五條產線、觸發表、內容卡片範本 |
-| `docs/CATALOG.md` | 199 筆完整清單，依 12 類排列，含上游、星數、語言、加入日期、自有改動 |
+| `docs/CATALOG.md` | 201 筆完整清單，依 12 類排列，含上游、星數、語言、加入日期、自有改動 |
 | `data/curation.json` | **唯一需要手工維護的檔案**：分類、處置、一句話用途 |
 | `data/forks.json` | 同步後的完整原始資料（機器可讀） |
 | `data/forks.csv` | 同資料的表格版，可直接丟進 Excel／Notion／Sheets |

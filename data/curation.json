@@ -571,7 +571,7 @@
   "mengto-skills": [
     "A",
     "參考",
-    "設計師／建構者的 agent skills（Meng To）"
+    "Meng To 的設計師 agent skills：3D 平面圖轉閣樓、墨筆標題、捲動換光 3D 場景"
   ],
   "pdoom-video": [
     "F",
@@ -1002,5 +1002,15 @@
     "E",
     "參考",
     "落地頁與 Figma 設計規則包，讓 AI 產出不像 AI 的頁面（landing-page-design、figma-designer）"
+  ],
+  "ak-threads-booster": [
+    "H",
+    "參考",
+    "AK 體的 Threads 寫文決策系統：用歷史貼文選題、起草、發文前診斷與表現預估"
+  ],
+  "cs329z-learning-notes": [
+    "K",
+    "參考",
+    "Stanford CS 329Z 社群讀書 wiki：AI agent 建置、測試、除錯的講義導讀與學習路徑"
   ]
 }
